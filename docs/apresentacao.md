@@ -2,7 +2,7 @@
 
 Regras do enunciado: o grupo responde às **15 perguntas oficiais usando o próprio dashboard**. A apresentação dura **até 7 minutos**, com respostas **curtas e diretas (~30 s cada)**. As perguntas são divididas entre os integrantes e **cada um responde a pelo menos 4**. O professor pode pedir a **qualquer integrante** que responda a **qualquer pergunta**, então todos devem saber todas.
 
-Os textos das perguntas são os do PDF oficial. As respostas abaixo são roteiros curtos para o grupo ajustar, com números tirados do dashboard (`python -m dashboard`) e dos CSVs em `data/`.
+Os textos das perguntas são os do PDF oficial. As respostas abaixo são roteiros curtos para o grupo ajustar, com números tirados do dashboard (`python -m scripts.dashboard`) e dos CSVs em `data/`.
 
 ## Divisão
 

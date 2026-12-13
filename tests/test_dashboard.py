@@ -8,11 +8,11 @@ import pandas as pd
 import pytest
 from streamlit.testing.v1 import AppTest
 
-import dashboard
+from scripts import dashboard
 from simulacao import carregar_parametros
 
 RAIZ = Path(__file__).resolve().parent.parent
-APP = str(RAIZ / "dashboard.py")
+APP = str(RAIZ / "scripts" / "dashboard.py")
 SECOES = ["1. Cenário", "2. Os dados", "3. Como os testes funcionam", "4. Erro tipo I",
           "5. Poder", "6. Dados reais", "7. Conclusão"]
 

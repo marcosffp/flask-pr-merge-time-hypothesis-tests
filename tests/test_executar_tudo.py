@@ -1,6 +1,6 @@
 import importlib
 
-import executar_tudo
+from scripts import executar_tudo
 
 
 def test_etapas_na_ordem_do_pipeline():

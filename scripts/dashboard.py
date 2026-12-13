@@ -1,7 +1,7 @@
 """
 Dashboard do LAB04. Execute na raiz do repositório:
 
-    python -m dashboard
+    python -m scripts.dashboard
 
 O comando inicia o Streamlit com este mesmo arquivo. Cada seção tem a própria
 função, e cada card preenche a sua.
@@ -15,7 +15,7 @@ import pandas as pd
 import streamlit as st
 from streamlit import runtime
 
-RAIZ = Path(__file__).resolve().parent
+RAIZ = Path(__file__).resolve().parent.parent
 URL_REPOSITORIO = "https://github.com/Laboratorio-Medicao/Lab04"
 URL_PROJECTS = "https://github.com/orgs/Laboratorio-Medicao/projects/1"
 # Link público do dashboard (Streamlit Community Cloud). Preencher após a publicação.
@@ -812,7 +812,7 @@ def main() -> None:
         renderizar()
         return
     try:
-        resultado = subprocess.run([sys.executable, "-m", "streamlit", "run", str(RAIZ / "dashboard.py")])
+        resultado = subprocess.run([sys.executable, "-m", "streamlit", "run", str(RAIZ / "scripts" / "dashboard.py")])
     except KeyboardInterrupt:
         sys.exit(0)
     sys.exit(resultado.returncode)
